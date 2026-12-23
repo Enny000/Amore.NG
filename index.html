@@ -7,6 +7,7 @@
   <meta name="theme-color" content="#f8f7f2">
   <title>Amore-G Nigeria Limited | IT &amp; Engineering Solutions</title>
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAQrSURBVHhe7ZtPSBVBHMc7dquL+zqV3TsEkbu+XXsiBBVIdQjNQEUqijo8DMJCTDBQKZICDTSIDmLxCMNDGBiB9OcSJSVFJZlYimjJi8puE7/Rea2/2dXZ3Zm1t9vA5/JmZt/+vt/v7O577Kxb97+JN80sMhKmXpoo0WsTpt78z7F4XqUAPnffDYrWLONmwjTmE5ZB8gXN1Bc00+jTrOIDuCahVpDauSlhGv34wPmIZhmPCpLJ7bhG17YYdWMaHyifgUQkLL0S18o1uoYcDhAdVhAhkdILo+Y8BpLguhyisuYFeIlrj0H0ESV67TIB4JbBDYo2z3LFb0ml1i9eJblB0SalFy65X2RwnbFg6Y4AT0t8Z/TRTCPN1n8ad8YCU2+mAtAfErgzDoQtQEX6NGnt7lwRGIPnKSNMATaX7SKTU5/I74XvKwJjYCyer4QwBTh/pZ0r1g0Yi+crISwBRN1nhJaCsATw4j4jlBSEIYBX9xmhpCAMAfy4z1CeAtUC+HWfoTwFqgUI4j5DaQpUCiDqfjY7x31mR2kKVAog6j48+a0mgrIUqBJA1P2Bh4N0fFfvLa7PjrIUqBJA1P2ymio6flv5vrVJgQoBvLrPWJMUqBDAq/uMNUmBbAH8us+4kenjxtqRngLZAoi6X322npsLQCrwWIzUFMgUQNT9F6Mj3Fw7kA48x47UFMgUIKj7jFBTIEsAWe4zQkuBLAFkuc8ILQUyBJDtPsOeguyPGfL523sykx3PfSYlBTIEEHX/TFsLN9eOWbeflB4/SGrajpGTV0+RrqFLZPBdL7n9+lqOzGgnmc1O5o4ZOAVBBRB1H8YY1eW0yIqmGlrkhTvnyMW7jcsKFOHBh7/PCoFTEFQAJ/chqiNfhsnTiftkaCxD+t/0cEUE5dXUYzkpCCKAm/s4tiqwL4VAKQgigJv7+GRVYV8KvlPgVwA394c/3uNOVAWwrGB5Tcy9DZYCvwI4uQ+3KnyiQWgbaKIXSbhgXs60c7dBjK8U+BHAzf3nk0NcESvR/aSdFljfk6ZF7k1X0LvE1t0lwt9px1cK/Ajg5P7PX/OOV3u7i0da6miBOw7v4Y4pgtP3YjynwKsAbk7AFRlufWOzIzSqX+en6B8ceH4Q3L7bjucUeBVAxAUA/t7Cc2Ug8v2eUuBFABEHAPhbS7b7DJFz8JQCLwIkqw5xb3M4cbSxgZsrE5G3TOBc8TxHvAgQSWwCNHCdcSAngKVXcp1xwNQbWALi9aI0g70wvSGV2sh1xoBl+wZgXw0eEGU0yxjPFU8FSBon8KAoo1lG6zIBoMFOCjwwkpjGNGwRwPXH52KId4vYW/TfHC/uwDVzLboPRvp1XKtrW9yDG5EtdKYxDxd5XOOqDS4UkAa4ZXAHzQeogcUd8JyDa/Pc4KGBLg344ZQHwD4oXINT+wOq1lIDlvZWSQAAAABJRU5ErkJggg==">
   <link rel="stylesheet" href="styles.css">
   <script src="site.js" defer></script>
 </head>
@@ -105,8 +106,13 @@
             <p>RAD networking equipment and engineering support for telecoms and IT infrastructure.</p>
           </article>
           <article class="service service-power">
-            <span class="service-icon" aria-hidden="true">↯</span>
-            <div><h3>Solar &amp; inverter installation</h3><p>Installation and servicing for solar panels, inverters and batteries.</p></div>
+            <div class="service-power-copy">
+              <span class="service-icon" aria-hidden="true">↯</span>
+              <h3>Solar &amp; inverter installation</h3>
+              <p>Installation and servicing for solar panels, inverters and batteries.</p>
+            </div>
+            <!-- Photo by Sasun Bughdaryan, https://unsplash.com/photos/SFNUwmLEOis -->
+            <img class="service-power-photo" src="assets/rooftop-solar.jpg" width="1200" height="800" alt="Rows of rooftop solar panels under a cloudy sky" loading="lazy">
           </article>
         </div>
         <a class="text-link section-link" href="services.html">View all services <span aria-hidden="true">→</span></a>
@@ -118,6 +124,7 @@
         <div>
           <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> About Amore-G</p>
           <h2 id="about-title">Engineering expertise, based in Lagos.</h2>
+          <img class="about-photo" src="assets/it-team.jpg" width="1200" height="800" alt="IT colleagues reviewing a network diagram" loading="lazy">
         </div>
         <div class="about-copy">
           <p>Amore-G Nigeria Limited is a privately held Nigerian company registered with the Corporate Affairs Commission. Our work spans telecoms, network engineering and software development.</p>
@@ -126,6 +133,29 @@
             <h3>Technical partners</h3>
             <p>Amore-G has worked with technical partners in India, South Africa, Israel, the UK, the US and Canada.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section equipment" aria-labelledby="equipment-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> Partners</p>
+          <h2 id="equipment-title">Equipment and product supply</h2></div>
+          <a class="text-link" href="partners.html">View partners <span aria-hidden="true">&#8594;</span></a>
+        </div>
+        <div class="partner-carousel">
+          <div class="carousel-controls" hidden>
+            <button type="button" data-slide="-1" aria-controls="home-equipment" aria-label="Previous image">&#8249;</button>
+            <button type="button" data-autoplay aria-controls="home-equipment">Pause</button>
+            <button type="button" data-slide="1" aria-controls="home-equipment" aria-label="Next image">&#8250;</button>
+          </div>
+          <ul class="partner-track" id="home-equipment" aria-label="Equipment brands" tabindex="0">
+            <li><img src="assets/equipment-computing.jpg" width="900" height="600" alt="" loading="lazy"><span>HP &amp; M2SYS</span></li>
+            <!-- Photo by Eric Stoynov, https://unsplash.com/photos/k27hkqXuveo -->
+            <li><img src="assets/server-racks.jpg" width="960" height="560" alt="" loading="lazy"><span>Sangoma &amp; RAD</span></li>
+            <li><img src="assets/equipment-office.jpg" width="900" height="600" alt="" loading="lazy"><span>Sharp &amp; Xerox</span></li>
+          </ul>
         </div>
       </div>
     </section>

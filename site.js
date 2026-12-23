@@ -91,3 +91,74 @@ if (calendar) {
   renderCalendar();
   calendar.hidden = false;
 }
+
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+for (const carousel of document.querySelectorAll('.partner-carousel')) {
+  const track = carousel.querySelector('.partner-track');
+  const controls = carousel.querySelector('.carousel-controls');
+  const autoplay = controls.querySelector('[data-autoplay]');
+  let playing = !reducedMotion.matches;
+  let visible = false;
+  let timer;
+
+  function move(direction) {
+    const end = track.scrollWidth - track.clientWidth;
+    const step = track.children[1].offsetLeft - track.children[0].offsetLeft;
+    let next = track.scrollLeft + step * direction;
+
+    if (direction > 0 && track.scrollLeft >= end - 2) next = 0;
+    if (direction < 0 && track.scrollLeft <= 2) next = end;
+
+    track.scrollTo({ left: next, behavior: reducedMotion.matches ? 'instant' : 'smooth' });
+  }
+
+  function updateAutoplay() {
+    autoplay.textContent = playing ? 'Pause' : 'Play';
+    autoplay.setAttribute('aria-label', playing ? 'Pause image rotation' : 'Play image rotation');
+  }
+
+  function scheduleAutoplay(delay = 3200) {
+    window.clearTimeout(timer);
+    if (!playing || !visible || document.hidden) return;
+
+    timer = window.setTimeout(() => {
+      move(1);
+      scheduleAutoplay();
+    }, delay);
+  }
+
+  for (const button of controls.querySelectorAll('[data-slide]')) {
+    button.addEventListener('click', () => {
+      move(Number(button.dataset.slide));
+      scheduleAutoplay();
+    });
+  }
+
+  autoplay.addEventListener('click', () => {
+    playing = !playing;
+    updateAutoplay();
+    scheduleAutoplay(1050);
+  });
+
+  reducedMotion.addEventListener('change', (event) => {
+    if (event.matches) {
+      playing = false;
+      updateAutoplay();
+      scheduleAutoplay();
+    }
+  });
+
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    scheduleAutoplay(1050);
+  }).observe(track);
+
+  document.addEventListener('visibilitychange', () => scheduleAutoplay(1050));
+  for (const event of ['pointerdown', 'wheel', 'keydown']) {
+    track.addEventListener(event, () => scheduleAutoplay(), { passive: true });
+  }
+
+  updateAutoplay();
+  controls.hidden = false;
+}
