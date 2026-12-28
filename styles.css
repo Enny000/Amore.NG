@@ -336,32 +336,6 @@ h3{
     transition: transform .36s ease-out;
 }
 
-.hero-figure figcaption{
-    position: absolute;
-    right: 12px;
-    bottom: 12px;
-    left: 12px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    max-width: fit-content;
-    padding: 8px 12px;
-    border: 1px solid #ffffff40;
-    border-radius: 18px;
-    background-color: #0a251bed;
-    color: var(--white);
-    font-size: 11px;
-}
-
-.hero-figure figcaption::before{
-    flex: none;
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background-color: var(--lime);
-    content: "";
-}
-
 .client-strip{
     border-bottom: 1px solid var(--line);
     background-color: var(--soft);
